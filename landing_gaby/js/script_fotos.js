@@ -100,13 +100,13 @@
                 mobile ? 30 : 40;
 
             const headerMin =
-                mobile ? 8 : 10;
+                mobile ? 15 : 10;
 
             const footerMax =
                 mobile ? 30 : 40;
 
             const footerMin =
-                mobile ? 8 : 10;
+                mobile ? 15 : 10;
 
             /*********************************
              HEADER
